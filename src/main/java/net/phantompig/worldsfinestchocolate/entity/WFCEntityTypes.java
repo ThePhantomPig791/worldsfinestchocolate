@@ -18,6 +18,13 @@ public class WFCEntityTypes {
             entityBuilder -> entityBuilder.sized(1, 1).eyeHeight(0).fireImmune().noLootTable()
     );
 
+    public static final Supplier<EntityType<ShrunkenStructureWithEnlargeDiscEntity>> SHRUNKEN_STRUCTURE_WITH_ENLARGE_DISC = ENTITY_TYPES.registerEntityType(
+            "shrunken_structure_with_enlarge_disc",
+            ShrunkenStructureWithEnlargeDiscEntity::new,
+            MobCategory.MISC,
+            entityBuilder -> entityBuilder.noLootTable().sized(0.5F, 0.5F).clientTrackingRange(16).updateInterval(1)
+    );
+
     public static void init(IEventBus bus) {
         ENTITY_TYPES.register(bus);
     }

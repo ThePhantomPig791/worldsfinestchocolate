@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "misc",
+  "input": "worldsfinest:shrunken_structure",
+  "material": "worldsfinest:enlarge_disc",
+  "material_count": 1,
+  "add_material_count_to_result": false,
+  "result": {
+    "id": "worldsfinestchocolate:shrunken_structure_with_enlarge_disc"
+  }
+}

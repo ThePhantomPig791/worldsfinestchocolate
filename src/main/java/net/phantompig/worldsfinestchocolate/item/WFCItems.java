@@ -34,6 +34,8 @@ public class WFCItems {
     public static final DeferredItem<Item> WRAPPED_CHOCOLATE_WITH_NUTS = ITEMS.registerItem("wrapped_chocolate_with_nuts", props -> new Item(props.food(WFCFood.CHOCOLATE_WITH_NUTS_PROPERTIES, WFCFood.CHOCOLATE_WITH_NUTS_CONSUMABLE).usingConvertsTo(Items.PAPER)));
     public static final DeferredItem<HeartOfTheSwampItem> CHOCOLATE_COVERED_HEART_OF_THE_SWAMP = ITEMS.registerItem("chocolate_covered_heart_of_the_swamp", props -> new HeartOfTheSwampItem(props.rarity(Rarity.UNCOMMON).food((new FoodProperties.Builder()).alwaysEdible().build(), WFCFood.CHOCOLATE_CONSUMABLE)));
 
+    public static final DeferredItem<ShrunkenStructureWithEnlargeDiscItem> SHRUNKEN_STRUCTURE_WITH_ENLARGE_DISC = ITEMS.registerItem("shrunken_structure_with_enlarge_disc", props -> new ShrunkenStructureWithEnlargeDiscItem(props.stacksTo(1)));
+
     public static void init(IEventBus bus) {
         ITEMS.register(bus);
     }

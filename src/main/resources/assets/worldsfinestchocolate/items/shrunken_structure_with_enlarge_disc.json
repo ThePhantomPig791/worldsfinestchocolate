@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "worldsfinestchocolate:item/shrunken_structure_with_enlarge_disc"
+      },
+      {
+        "type": "minecraft:special",
+        "base": "worldsfinest:item/shrunken_structure",
+        "model": {
+          "type": "worldsfinest:shrunken_structure"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "worldsfinest:item/enlarge_disc"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "firstperson_righthand": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "firstperson_lefthand": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "gui": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "head": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "ground": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    },
+    "fixed": {
+      "rotation": [-15, 0, 0],
+      "scale": [0.25, 0.25, 0.25],
+      "translation": [0, 2, -3]
+    }
+  }
+}
