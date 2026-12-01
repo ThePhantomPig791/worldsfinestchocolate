@@ -64,12 +64,12 @@ public class WFCItems {
     }
 
     public static class WFCFood {
-        public static final FoodProperties CHOCOLATE_PROPERTIES = (new FoodProperties.Builder()).nutrition(1).saturationModifier(1).alwaysEdible().build();
-        public static final FoodProperties CHOCOLATE_ANT_PROPERTIES = (new FoodProperties.Builder()).nutrition(3).saturationModifier(1).alwaysEdible().build();
-        public static final FoodProperties CHOCOLATE_COVERED_ACORN_PROPERTIES = (new FoodProperties.Builder()).nutrition(1).saturationModifier(4).alwaysEdible().build();
-        public static final FoodProperties CHOCOLATE_WITH_NUTS_PROPERTIES = (new FoodProperties.Builder()).nutrition(4).saturationModifier(4).alwaysEdible().build();
-        public static final FoodProperties ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(6).saturationModifier(6).build();
-        public static final FoodProperties COOKED_ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(9).saturationModifier(8).build();
+        public static final FoodProperties CHOCOLATE_PROPERTIES = (new FoodProperties.Builder()).nutrition(1).saturationModifier(0.1f).alwaysEdible().build();
+        public static final FoodProperties CHOCOLATE_ANT_PROPERTIES = (new FoodProperties.Builder()).nutrition(3).saturationModifier(0.2f).alwaysEdible().build();
+        public static final FoodProperties CHOCOLATE_COVERED_ACORN_PROPERTIES = (new FoodProperties.Builder()).nutrition(1).saturationModifier(0.4f).alwaysEdible().build();
+        public static final FoodProperties CHOCOLATE_WITH_NUTS_PROPERTIES = (new FoodProperties.Builder()).nutrition(4).saturationModifier(0.5f).alwaysEdible().build();
+        public static final FoodProperties ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(6).saturationModifier(0.9f).build();
+        public static final FoodProperties COOKED_ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(9).saturationModifier(0.75f).build();
 
         public static final Consumable CHOCOLATE_CONSUMABLE = Consumables.defaultFood().consumeSeconds(0.8f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 140, 2), new MobEffectInstance(MobEffects.SLOWNESS, 300, 0)))).build();
         public static final Consumable CHOCOLATE_COVERED_BULLET_ANT_CONSUMABLE = Consumables.defaultFood().consumeSeconds(0.8f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 120, 3), new MobEffectInstance(MobEffects.SLOWNESS, 180, 0), new MobEffectInstance(MobEffects.POISON, 60, 2)))).build();
