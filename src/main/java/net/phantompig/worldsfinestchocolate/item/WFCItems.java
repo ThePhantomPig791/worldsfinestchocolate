@@ -36,6 +36,11 @@ public class WFCItems {
 
     public static final DeferredItem<ShrunkenStructureWithEnlargeDiscItem> SHRUNKEN_STRUCTURE_WITH_ENLARGE_DISC = ITEMS.registerItem("shrunken_structure_with_enlarge_disc", props -> new ShrunkenStructureWithEnlargeDiscItem(props.stacksTo(1)));
 
+    public static final DeferredItem<Item> ROADKILL = ITEMS.registerItem("roadkill", props -> new Item(props.food(WFCFood.ROADKILL_PROPERTIES, WFCFood.ROADKILL_CONSUMABLE)));
+    public static final DeferredItem<Item> COOKED_ROADKILL = ITEMS.registerItem("cooked_roadkill", props -> new Item(props.food(WFCFood.COOKED_ROADKILL_PROPERTIES)));
+    public static final DeferredItem<Item> CHOCOLATE_COVERED_ROADKILL = ITEMS.registerItem("chocolate_covered_roadkill", props -> new Item(props.food(WFCFood.COOKED_ROADKILL_PROPERTIES, WFCFood.CHOCOLATE_COVERED_ROADKILL_CONSUMABLE)));
+    public static final DeferredItem<Item> WRAPPED_CHOCOLATE_COVERED_ROADKILL = ITEMS.registerItem("wrapped_chocolate_covered_roadkill", props -> new Item(props.food(WFCFood.COOKED_ROADKILL_PROPERTIES, WFCFood.CHOCOLATE_COVERED_ROADKILL_CONSUMABLE).usingConvertsTo(Items.PAPER)));
+
     public static void init(IEventBus bus) {
         ITEMS.register(bus);
     }
@@ -51,6 +56,10 @@ public class WFCItems {
             event.insertAfter(CHOCOLATE_COVERED_ANT.toStack(), CHOCOLATE_COVERED_BULLET_ANT.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(CHOCOLATE_COVERED_BULLET_ANT.toStack(), CHOCOLATE_COVERED_CARPENTER_ANT.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(WFItems.HEART_OF_THE_SWAMP.toStack(), CHOCOLATE_COVERED_HEART_OF_THE_SWAMP.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(Items.COOKED_RABBIT.getDefaultInstance(), ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(ROADKILL.toStack(), COOKED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(COOKED_ROADKILL.toStack(), CHOCOLATE_COVERED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            event.insertAfter(CHOCOLATE_COVERED_ROADKILL.toStack(), WRAPPED_CHOCOLATE_COVERED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
         }
     }
 
@@ -59,10 +68,14 @@ public class WFCItems {
         public static final FoodProperties CHOCOLATE_ANT_PROPERTIES = (new FoodProperties.Builder()).nutrition(3).saturationModifier(1).alwaysEdible().build();
         public static final FoodProperties CHOCOLATE_COVERED_ACORN_PROPERTIES = (new FoodProperties.Builder()).nutrition(1).saturationModifier(4).alwaysEdible().build();
         public static final FoodProperties CHOCOLATE_WITH_NUTS_PROPERTIES = (new FoodProperties.Builder()).nutrition(4).saturationModifier(4).alwaysEdible().build();
+        public static final FoodProperties ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(6).saturationModifier(6).build();
+        public static final FoodProperties COOKED_ROADKILL_PROPERTIES = (new FoodProperties.Builder()).nutrition(9).saturationModifier(8).build();
 
         public static final Consumable CHOCOLATE_CONSUMABLE = Consumables.defaultFood().consumeSeconds(0.8f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 140, 2), new MobEffectInstance(MobEffects.SLOWNESS, 300, 0)))).build();
         public static final Consumable CHOCOLATE_COVERED_BULLET_ANT_CONSUMABLE = Consumables.defaultFood().consumeSeconds(0.8f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 120, 3), new MobEffectInstance(MobEffects.SLOWNESS, 180, 0), new MobEffectInstance(MobEffects.POISON, 60, 2)))).build();
         public static final Consumable CHOCOLATE_COVERED_CARPENTER_ANT_CONSUMABLE = Consumables.defaultFood().consumeSeconds(0.8f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 180, 6), new MobEffectInstance(MobEffects.SLOWNESS, 1000, 1)))).build();
         public static final Consumable CHOCOLATE_WITH_NUTS_CONSUMABLE = Consumables.defaultFood().onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 140, 2), new MobEffectInstance(MobEffects.SLOWNESS, 240, 0)))).build();
+        public static final Consumable ROADKILL_CONSUMABLE = Consumables.defaultFood().onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.POISON, 140, 0), new MobEffectInstance(MobEffects.HUNGER, 120, 0)))).build();
+        public static final Consumable CHOCOLATE_COVERED_ROADKILL_CONSUMABLE = Consumables.defaultFood().onConsume(new ApplyStatusEffectsConsumeEffect(List.of(new MobEffectInstance(MobEffects.SPEED, 80, 3), new MobEffectInstance(MobEffects.SLOWNESS, 120, 1)))).build();
     }
 }

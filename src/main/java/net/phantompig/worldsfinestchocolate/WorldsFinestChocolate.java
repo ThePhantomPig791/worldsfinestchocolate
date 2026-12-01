@@ -1,5 +1,6 @@
 package net.phantompig.worldsfinestchocolate;
 
+import net.minecraft.resources.Identifier;
 import net.neoforged.fml.config.ModConfig;
 import net.phantompig.worldsfinestchocolate.entity.WFCEntityTypes;
 import net.phantompig.worldsfinestchocolate.item.WFCItems;
@@ -23,5 +24,9 @@ public class WorldsFinestChocolate {
         modContainer.registerConfig(ModConfig.Type.SERVER, WFCConfig.SPEC);
 
         LOGGER.info("World's Finest Chocolate initialized 😋");
+    }
+
+    public static Identifier id(String path) {
+        return Identifier.fromNamespaceAndPath(MOD_ID, path);
     }
 }

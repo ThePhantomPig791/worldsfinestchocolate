@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "worldsfinestchocolate:roadkill",
+  "result": "worldsfinestchocolate:cooked_roadkill",
+  "experience": 0.5
+}

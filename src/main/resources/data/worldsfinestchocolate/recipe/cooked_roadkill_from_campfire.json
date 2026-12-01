@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "worldsfinestchocolate:roadkill",
+  "result": "worldsfinestchocolate:cooked_roadkill",
+  "experience": 0.5,
+  "cookingtime": 600
+}

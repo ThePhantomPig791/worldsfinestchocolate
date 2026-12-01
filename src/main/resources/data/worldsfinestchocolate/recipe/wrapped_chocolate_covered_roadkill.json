@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "worldsfinestchocolate:chocolate_covered_roadkill"
+  ],
+  "result": {
+    "id": "worldsfinestchocolate:wrapped_chocolate_covered_roadkill"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_roadkill": {
+      "conditions": {
+        "items": [
+          {
+            "items": "worldsfinestchocolate:roadkill"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "worldsfinestchocolate:cooked_roadkill"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_roadkill",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "worldsfinestchocolate:cooked_roadkill",
+      "worldsfinestchocolate:cooked_roadkill_from_smoking",
+      "worldsfinestchocolate:cooked_roadkill_from_campfire",
+      "worldsfinestchocolate:chocolate_covered_roadkill",
+      "worldsfinestchocolate:wrapped_chocolate_covered_roadkill"
+    ]
+  }
+}

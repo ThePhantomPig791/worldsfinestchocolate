@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:pig",
+    {
+      "id": "worldsfinest:squirrel",
+      "required": false
+    }
+  ]
+}
