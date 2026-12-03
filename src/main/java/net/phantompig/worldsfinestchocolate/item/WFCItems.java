@@ -56,10 +56,12 @@ public class WFCItems {
             event.insertAfter(CHOCOLATE_COVERED_ANT.toStack(), CHOCOLATE_COVERED_BULLET_ANT.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(CHOCOLATE_COVERED_BULLET_ANT.toStack(), CHOCOLATE_COVERED_CARPENTER_ANT.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(WFItems.HEART_OF_THE_SWAMP.toStack(), CHOCOLATE_COVERED_HEART_OF_THE_SWAMP.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            /*
             event.insertAfter(Items.COOKED_RABBIT.getDefaultInstance(), ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(ROADKILL.toStack(), COOKED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(COOKED_ROADKILL.toStack(), CHOCOLATE_COVERED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
             event.insertAfter(CHOCOLATE_COVERED_ROADKILL.toStack(), WRAPPED_CHOCOLATE_COVERED_ROADKILL.toStack(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+            */
         }
     }
 
